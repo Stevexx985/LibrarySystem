@@ -1,0 +1,14 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #c0c4cc; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #909399; }
+.page-container { background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); padding: 24px; }
+.page-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 2px solid #f0f2f5; }
+.page-title { font-size: 20px; font-weight: 600; color: #1d2129; display: flex; align-items: center; gap: 8px; }
+.page-title-icon { color: #409eff; }
+.search-area { background: #fafbfc; border: 1px solid #e8eaed; border-radius: 10px; padding: 20px; margin-bottom: 20px; }
+.search-area .el-form-item { margin-bottom: 0; }
+.table-actions { display: flex; gap: 8px; }
+.status-tag { font-weight: 500; }
+.pagination-wrap { margin-top: 20px; display: flex; justify-content: flex-end; }
